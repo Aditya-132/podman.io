@@ -212,6 +212,7 @@ const LearnArticles = () => {
           <a
             href="https://blog.podman.io"
             target="_blank"
+            rel="noopener noreferrer"
             className="underline-offset-4 transition duration-150 ease-linear hover:text-purple-700 dark:hover:text-purple-500">
             on our Blog!
           </a>
